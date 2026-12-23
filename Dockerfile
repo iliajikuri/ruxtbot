@@ -3,7 +3,6 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 RUN addgroup --system rustbot && adduser --system --ingroup rustbot rustbot && mkdir /data && chown rustbot:rustbot /data
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
 COPY rustbot ./rustbot
 COPY data ./data
 COPY assets ./assets
