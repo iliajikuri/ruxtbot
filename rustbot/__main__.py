@@ -106,7 +106,7 @@ class RustBot(commands.Bot):
 
     async def on_ready(self):
         logging.info('RuxtBot connected as %s', self.user)
-        await self.change_presence(activity=discord.Activity(type=discord.ActivityType.watching, name='My first bot, made by a non-programmer, so please don't judge too strictly.'))
+        await self.change_presence(activity=discord.Activity(type=discord.ActivityType.watching, name="My first bot, made by a non-programmer, so please don't judge too strictly."))
 
     async def close(self):
         self.poll.cancel()
