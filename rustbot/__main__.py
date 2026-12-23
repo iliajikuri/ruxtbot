@@ -533,9 +533,7 @@ def main():
     register_maintenance(bot)
     bot.run(s.discord_token)
 
-@bot.tree.command(name="play", description="Включить музыку")
-async def play_command(interaction: discord.Interaction):
-    await interaction.response.send_message("Команда play работает!")
+
 
 if __name__ == '__main__':
     main()
