@@ -14,6 +14,7 @@ class Settings:
     poll_interval: int
     log_level: str
     data_path: str
+    database_url: str
     steam_api_key: str | None = None
 
     @classmethod
