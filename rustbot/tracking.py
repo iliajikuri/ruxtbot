@@ -1,6 +1,6 @@
 """SQLite persistence: watches, per-guild settings, imported servers and the player book."""
-import os
 from __future__ import annotations
+import os
 import sqlite3
 import time
 from dataclasses import dataclass
