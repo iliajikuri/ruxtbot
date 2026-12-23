@@ -10,7 +10,7 @@ class Settings:
     """Process settings. Only DISCORD_TOKEN is required; everything else has a default."""
     discord_token: str
     battlemetrics_token: str | None
-    state_path: str =  "/tmp/rustbot.sqlite"
+    state_path: str
     poll_interval: int
     log_level: str
     data_path: str
